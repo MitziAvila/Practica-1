@@ -1,6 +1,6 @@
-#Include <studio.h>
+#include <stdio.h>
 
-vold main ()
+void main ()
 {
-  printf("Hola Mundo);
+  printf("Hola Mundo");
 }
